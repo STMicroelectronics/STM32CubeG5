@@ -1,7 +1,7 @@
 {
   "disclaimer": "Do not modify this file as it is used by STM32CubeMX2 to determine what and how to update your project with new configuration",
   "version": "1.0.0",
-  "timestamp": "2026-09-18T18:30:06.980Z",
+  "timestamp": "2026-12-09T07:36:48.253Z",
   "files": [
     {
       "fileGroup": "project_file",
@@ -15,7 +15,7 @@
       "fileGroup": "project_file",
       "checksum": {
         "algo": "sha256",
-        "digest": "b84efb0c96d9b558525cae77e74b186cdb2e3d535d6f9566f54fabc22e15a62d"
+        "digest": "68cdc4c6b277b78d616059857e534a7a87f16197362669eeddfe7ef47bf16e69"
       },
       "file": "project/hal_flash_erase_program.cproject.yml"
     }

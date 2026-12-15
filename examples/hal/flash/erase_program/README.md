@@ -2,7 +2,7 @@
 
 # __Example: *hal_flash_erase_program*__
 
-**Example version:** 2.0.7
+**Example version:** 2.1.0
 
 [![User Manual](doc/read_the-UM.svg)](https://dev.st.com/stm32cube-docs/examples/arch-v1/en/index.html "An offline version is also available in the Cube firmware package.")
 
@@ -71,6 +71,7 @@ No specific hardware setup is needed for this example.
 This section describes the exact hardware configurations of your project.
 
 
+
 <details>
   <summary>On STM32G5 series.</summary>
   <details>
@@ -83,6 +84,7 @@ This section describes the exact hardware configurations of your project.
 
   </details>
 </details>
+
 
 
 ## __4. Troubleshooting__

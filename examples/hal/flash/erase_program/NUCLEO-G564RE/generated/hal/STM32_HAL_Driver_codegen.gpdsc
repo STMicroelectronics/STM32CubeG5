@@ -382,7 +382,7 @@
       <require condition="HAL Generated code"/>
       <require Cclass="Device" Cgroup="STM32 HAL" Csub="GPIO"/>
       <require Cclass="Device" Cgroup="STM32 HAL" Csub="PWR"/>
-      <require Cclass="Device" Cgroup="STM32 LL" Csub="SBS"/>
+      <require Cclass="Device" Cgroup="STM32 HAL" Csub="SBS"/>
     </condition>
     <condition id="HAL CORE GPIO DMA Init">
       <description>STMicroelectronics HAL CORE, GPIO and DMA Init dependencies</description>
@@ -434,6 +434,7 @@
       <require condition="HAL CORE GPIO DMA Init"/>
       <require condition="HAL System Init"/>
       <require Cclass="Device" Cgroup="STM32 LL" Csub="ADC"/>
+      <require Cclass="Device" Cgroup="STM32 HAL" Csub="SBS"/>
     </condition>
     <condition id="HAL CORE GPIO Init and COMP">
       <description>STMicroelectronics HAL COMP Init dependencies</description>
@@ -550,7 +551,7 @@
     <condition id="HAL CORE Init and SBS">
       <description>STMicroelectronics HAL SBS Init dependencies</description>
       <require condition="CMSIS Core"/>
-      <require Cclass="Device" Cgroup="STM32 LL" Csub="SBS"/>
+      <require Cclass="Device" Cgroup="STM32 HAL" Csub="SBS"/>
     </condition>
     <condition id="HAL CORE Init and RAMCFG">
       <description>STMicroelectronics HAL RAMCFG Init dependencies</description>
@@ -679,6 +680,13 @@
       <files>
         <file category="source" name="mx_rcc.c" />
         <file category="header" name="mx_rcc.h" />
+      </files>
+    </component>
+    <component generator="stm32g5xx_hal_mx2codegen" Cclass="Device" Cgroup="STM32CubeMX2 Config" Csub="SBS"   Cversion="2.0.0" condition="HAL CORE Init and SBS">
+      <description>TO BE DEFINED</description>
+      <files>
+        <file category="source" name="mx_sbs.c" />
+        <file category="header" name="mx_sbs.h" />
       </files>
     </component>
     <component generator="stm32g5xx_hal_mx2codegen" Cclass="Device" Cgroup="STM32CubeMX2 Config" Csub="System"   Cversion="2.0.0" condition="HAL System Init">

@@ -33,6 +33,7 @@ extern "C" {
 #include "mx_gpio_default.h"
 #include "mx_icache.h"
 #include "mx_rcc.h"
+#include "mx_sbs.h"
 #include "mx_usart2.h"
 
 /* Exported types ------------------------------------------------------------*/
@@ -90,6 +91,12 @@ extern "C" {
     ************************************************************* */
 
   /* *************************************************************
+    SBS: No software label has been defined for this peripheral instance
+      in the STM32CubeMX2 configuration panel.
+      As a result, no aliases are generated for mx_sbs_init
+    ************************************************************* */
+
+  /* *************************************************************
     USART2: No software label has been defined for this peripheral instance
       in the STM32CubeMX2 configuration panel.
       As a result, no aliases are generated for mx_usart2_uart_init
@@ -137,6 +144,12 @@ extern "C" {
     ICACHE: No software label has been defined for this peripheral instance
       in the STM32CubeMX2 configuration panel.
       As a result, no aliases are generated for mx_icache_deinit
+    ************************************************************* */
+
+  /* *************************************************************
+    SBS: No software label has been defined for this peripheral instance
+      in the STM32CubeMX2 configuration panel.
+      As a result, no aliases are generated for mx_sbs_deinit
     ************************************************************* */
 
   /* *************************************************************

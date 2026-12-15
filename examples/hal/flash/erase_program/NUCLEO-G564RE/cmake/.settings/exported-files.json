@@ -1,7 +1,7 @@
 {
   "disclaimer": "Do not modify this file as it is used by STM32CubeMX2 to determine what and how to update your project with new configuration",
   "version": "1.0.0",
-  "timestamp": "2026-09-18T18:31:16.837Z",
+  "timestamp": "2026-12-09T07:37:24.504Z",
   "files": [
     {
       "fileGroup": "project_file",
@@ -31,7 +31,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "32e28a94a45a7642142daec506170e7792cad27976984cde4d96cb18ef226a93"
+        "digest": "ab315f0b6293f6bb9172943198a6ef384bb96e30ebc108e34e6f9905d6828fce"
       },
       "file": "cmake/components.cmake"
     },

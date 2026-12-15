@@ -66,6 +66,7 @@ project:
     - component: STMicroelectronics::Device:STM32 HAL:PWR@2.0.0
     - component: STMicroelectronics::Device:STM32 HAL:Q@2.0.0
     - component: STMicroelectronics::Device:STM32 HAL:RCC@2.0.0
+    - component: STMicroelectronics::Device:STM32 HAL:SBS@2.0.0
     - component: STMicroelectronics::Device:STM32 HAL:UART@2.0.0
     - component: STMicroelectronics::Device:STM32 HAL:timebases&SYSTICK@2.0.0
     - component: STMicroelectronics::Device:STM32 LL:BUS@2.0.0
@@ -88,6 +89,7 @@ project:
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:GPIO@2.0.0
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:ICACHE@2.0.0
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:RCC@2.0.0
+    - component: STMicroelectronics::Device:STM32CubeMX2 Config:SBS@2.0.0
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:System@2.0.0
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:UART@2.0.0
     - component: STMicroelectronics::Device:Startup@2.0.0

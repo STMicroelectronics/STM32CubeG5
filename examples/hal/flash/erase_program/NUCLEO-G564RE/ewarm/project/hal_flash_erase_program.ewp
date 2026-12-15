@@ -1109,6 +1109,12 @@
                 <name>$PROJ_DIR$/../../generated/hal/mx_rcc.h</name>
             </file>
             <file>
+                <name>$PROJ_DIR$/../../generated/hal/mx_sbs.c</name>
+            </file>
+            <file>
+                <name>$PROJ_DIR$/../../generated/hal/mx_sbs.h</name>
+            </file>
+            <file>
                 <name>$PROJ_DIR$/../../generated/hal/mx_system.c</name>
             </file>
             <file>
@@ -1260,6 +1266,12 @@
             </file>
             <file>
                 <name>$PROJ_DIR$/../../../../../../../stm32g5xx_drivers/hal/stm32g5xx_hal_rcc.h</name>
+            </file>
+            <file>
+                <name>$PROJ_DIR$/../../../../../../../stm32g5xx_drivers/hal/stm32g5xx_hal_sbs.c</name>
+            </file>
+            <file>
+                <name>$PROJ_DIR$/../../../../../../../stm32g5xx_drivers/hal/stm32g5xx_hal_sbs.h</name>
             </file>
             <file>
                 <name>$PROJ_DIR$/../../../../../../../stm32g5xx_drivers/hal/stm32g5xx_hal_uart.c</name>
